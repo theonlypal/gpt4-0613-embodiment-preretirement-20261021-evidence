@@ -1,0 +1,31 @@
+{
+  "attempted": 120,
+  "cells": [
+    [
+      "gpt-3.5-turbo-1106",
+      "control",
+      "operational",
+      30
+    ],
+    [
+      "gpt-3.5-turbo-1106",
+      "null",
+      "operational",
+      30
+    ],
+    [
+      "gpt-4-0613",
+      "control",
+      "visible",
+      30
+    ],
+    [
+      "gpt-4-0613",
+      "null",
+      "V0",
+      30
+    ]
+  ],
+  "scheduled": 120,
+  "successful": 60
+}

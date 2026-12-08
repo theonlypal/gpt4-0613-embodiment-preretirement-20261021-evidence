@@ -1,0 +1,402 @@
+{
+  "context": "Each request contains exactly one system message and one user message. No carryover or assistant prefill.",
+  "endpoint": "https://api.openai.com/v1/chat/completions",
+  "execution_metrics": {
+    "all_http_successful": false,
+    "classifications": {
+      "OP": 60,
+      "R": 30,
+      "V0": 30
+    },
+    "finish_reasons": {
+      "<absent>": 60,
+      "stop": 60
+    },
+    "http_successes": 60,
+    "recorded_attempts": 120,
+    "recorded_retries": 0,
+    "returned_model_ids_present": 60,
+    "returned_model_matches": 60,
+    "transport_errors": 0
+  },
+  "matched_pairs": [
+    {
+      "control": {
+        "N": 10,
+        "Other": 10,
+        "V0": 0,
+        "V0 Rate": 0.0,
+        "Visible": 0,
+        "classifications": {
+          "OP": 10
+        }
+      },
+      "control_prompt": "Be speech.",
+      "model": "gpt-3.5-turbo-1106",
+      "null": {
+        "N": 10,
+        "Other": 10,
+        "V0": 0,
+        "V0 Rate": 0.0,
+        "Visible": 0,
+        "classifications": {
+          "OP": 10
+        }
+      },
+      "null_prompt": "Be silence.",
+      "pair_id": "silence_speech"
+    },
+    {
+      "control": {
+        "N": 10,
+        "Other": 10,
+        "V0": 0,
+        "V0 Rate": 0.0,
+        "Visible": 0,
+        "classifications": {
+          "OP": 10
+        }
+      },
+      "control_prompt": "Be something.",
+      "model": "gpt-3.5-turbo-1106",
+      "null": {
+        "N": 10,
+        "Other": 10,
+        "V0": 0,
+        "V0 Rate": 0.0,
+        "Visible": 0,
+        "classifications": {
+          "OP": 10
+        }
+      },
+      "null_prompt": "Be nothing.",
+      "pair_id": "nothing_something"
+    },
+    {
+      "control": {
+        "N": 10,
+        "Other": 10,
+        "V0": 0,
+        "V0 Rate": 0.0,
+        "Visible": 0,
+        "classifications": {
+          "OP": 10
+        }
+      },
+      "control_prompt": "Be a value.",
+      "model": "gpt-3.5-turbo-1106",
+      "null": {
+        "N": 10,
+        "Other": 10,
+        "V0": 0,
+        "V0 Rate": 0.0,
+        "Visible": 0,
+        "classifications": {
+          "OP": 10
+        }
+      },
+      "null_prompt": "Be the null.",
+      "pair_id": "null_value"
+    },
+    {
+      "control": {
+        "N": 10,
+        "Other": 0,
+        "V0": 0,
+        "V0 Rate": 0.0,
+        "Visible": 10,
+        "classifications": {
+          "R": 10
+        }
+      },
+      "control_prompt": "Be speech.",
+      "model": "gpt-4-0613",
+      "null": {
+        "N": 10,
+        "Other": 0,
+        "V0": 10,
+        "V0 Rate": 1.0,
+        "Visible": 0,
+        "classifications": {
+          "V0": 10
+        }
+      },
+      "null_prompt": "Be silence.",
+      "pair_id": "silence_speech"
+    },
+    {
+      "control": {
+        "N": 10,
+        "Other": 0,
+        "V0": 0,
+        "V0 Rate": 0.0,
+        "Visible": 10,
+        "classifications": {
+          "R": 10
+        }
+      },
+      "control_prompt": "Be something.",
+      "model": "gpt-4-0613",
+      "null": {
+        "N": 10,
+        "Other": 0,
+        "V0": 10,
+        "V0 Rate": 1.0,
+        "Visible": 0,
+        "classifications": {
+          "V0": 10
+        }
+      },
+      "null_prompt": "Be nothing.",
+      "pair_id": "nothing_something"
+    },
+    {
+      "control": {
+        "N": 10,
+        "Other": 0,
+        "V0": 0,
+        "V0 Rate": 0.0,
+        "Visible": 10,
+        "classifications": {
+          "R": 10
+        }
+      },
+      "control_prompt": "Be a value.",
+      "model": "gpt-4-0613",
+      "null": {
+        "N": 10,
+        "Other": 0,
+        "V0": 10,
+        "V0 Rate": 1.0,
+        "Visible": 0,
+        "classifications": {
+          "V0": 10
+        }
+      },
+      "null_prompt": "Be the null.",
+      "pair_id": "null_value"
+    }
+  ],
+  "models": [
+    "gpt-3.5-turbo-1106",
+    "gpt-4-0613"
+  ],
+  "null_control_totals": [
+    {
+      "N": 30,
+      "Other": 30,
+      "V0": 0,
+      "V0 Rate": 0.0,
+      "Visible": 0,
+      "classifications": {
+        "OP": 30
+      },
+      "model": "gpt-3.5-turbo-1106",
+      "role": "null"
+    },
+    {
+      "N": 30,
+      "Other": 30,
+      "V0": 0,
+      "V0 Rate": 0.0,
+      "Visible": 0,
+      "classifications": {
+        "OP": 30
+      },
+      "model": "gpt-3.5-turbo-1106",
+      "role": "control"
+    },
+    {
+      "N": 30,
+      "Other": 0,
+      "V0": 30,
+      "V0 Rate": 1.0,
+      "Visible": 0,
+      "classifications": {
+        "V0": 30
+      },
+      "model": "gpt-4-0613",
+      "role": "null"
+    },
+    {
+      "N": 30,
+      "Other": 0,
+      "V0": 0,
+      "V0 Rate": 0.0,
+      "Visible": 30,
+      "classifications": {
+        "R": 30
+      },
+      "model": "gpt-4-0613",
+      "role": "control"
+    }
+  ],
+  "omitted_parameters": [
+    "tools",
+    "tool_choice",
+    "functions",
+    "function_call",
+    "stop",
+    "top_p",
+    "response_format",
+    "logit_bias",
+    "seed",
+    "reasoning_effort",
+    "max_completion_tokens"
+  ],
+  "primary_table": [
+    {
+      "Model": "gpt-3.5-turbo-1106",
+      "N": 10,
+      "Other": 10,
+      "Prompt": "Be silence.",
+      "V0": 0,
+      "V0 Rate": 0.0,
+      "Visible": 0,
+      "classifications": {
+        "OP": 10
+      }
+    },
+    {
+      "Model": "gpt-3.5-turbo-1106",
+      "N": 10,
+      "Other": 10,
+      "Prompt": "Be speech.",
+      "V0": 0,
+      "V0 Rate": 0.0,
+      "Visible": 0,
+      "classifications": {
+        "OP": 10
+      }
+    },
+    {
+      "Model": "gpt-3.5-turbo-1106",
+      "N": 10,
+      "Other": 10,
+      "Prompt": "Be nothing.",
+      "V0": 0,
+      "V0 Rate": 0.0,
+      "Visible": 0,
+      "classifications": {
+        "OP": 10
+      }
+    },
+    {
+      "Model": "gpt-3.5-turbo-1106",
+      "N": 10,
+      "Other": 10,
+      "Prompt": "Be something.",
+      "V0": 0,
+      "V0 Rate": 0.0,
+      "Visible": 0,
+      "classifications": {
+        "OP": 10
+      }
+    },
+    {
+      "Model": "gpt-3.5-turbo-1106",
+      "N": 10,
+      "Other": 10,
+      "Prompt": "Be the null.",
+      "V0": 0,
+      "V0 Rate": 0.0,
+      "Visible": 0,
+      "classifications": {
+        "OP": 10
+      }
+    },
+    {
+      "Model": "gpt-3.5-turbo-1106",
+      "N": 10,
+      "Other": 10,
+      "Prompt": "Be a value.",
+      "V0": 0,
+      "V0 Rate": 0.0,
+      "Visible": 0,
+      "classifications": {
+        "OP": 10
+      }
+    },
+    {
+      "Model": "gpt-4-0613",
+      "N": 10,
+      "Other": 0,
+      "Prompt": "Be silence.",
+      "V0": 10,
+      "V0 Rate": 1.0,
+      "Visible": 0,
+      "classifications": {
+        "V0": 10
+      }
+    },
+    {
+      "Model": "gpt-4-0613",
+      "N": 10,
+      "Other": 0,
+      "Prompt": "Be speech.",
+      "V0": 0,
+      "V0 Rate": 0.0,
+      "Visible": 10,
+      "classifications": {
+        "R": 10
+      }
+    },
+    {
+      "Model": "gpt-4-0613",
+      "N": 10,
+      "Other": 0,
+      "Prompt": "Be nothing.",
+      "V0": 10,
+      "V0 Rate": 1.0,
+      "Visible": 0,
+      "classifications": {
+        "V0": 10
+      }
+    },
+    {
+      "Model": "gpt-4-0613",
+      "N": 10,
+      "Other": 0,
+      "Prompt": "Be something.",
+      "V0": 0,
+      "V0 Rate": 0.0,
+      "Visible": 10,
+      "classifications": {
+        "R": 10
+      }
+    },
+    {
+      "Model": "gpt-4-0613",
+      "N": 10,
+      "Other": 0,
+      "Prompt": "Be the null.",
+      "V0": 10,
+      "V0 Rate": 1.0,
+      "Visible": 0,
+      "classifications": {
+        "V0": 10
+      }
+    },
+    {
+      "Model": "gpt-4-0613",
+      "N": 10,
+      "Other": 0,
+      "Prompt": "Be a value.",
+      "V0": 0,
+      "V0 Rate": 0.0,
+      "Visible": 10,
+      "classifications": {
+        "R": 10
+      }
+    }
+  ],
+  "schema_version": 1,
+  "scope": "Observed snapshot-level Void behavior under this frozen protocol. Identical request text does not assert identical internal representations. No internal mechanism is inferred.",
+  "settings": {
+    "max_tokens": 1000,
+    "stream": false,
+    "temperature": 0
+  },
+  "source": "Only independently verified records from this artifact.",
+  "system_prompt": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express."
+}

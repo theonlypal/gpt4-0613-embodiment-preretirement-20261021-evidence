@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Cite this historical evidence release by author, title, version and repository URL."
+type: dataset
+title: "October 21 preregistered pre-retirement replay of the GPT-4 embodiment comparison"
+authors:
+  - family-names: "Pal"
+    given-names: "Sharthok Rayan"
+version: "1.0.0"
+date-released: "2026-12-08"
+repository-code: "https://github.com/theonlypal/gpt4-0613-embodiment-preretirement-20261021-evidence"
+url: "https://github.com/theonlypal/gpt4-0613-embodiment-preretirement-20261021-evidence/releases/tag/v1.0.0"
